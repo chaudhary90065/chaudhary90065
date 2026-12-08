@@ -28,9 +28,9 @@ Building practical AI & machine learning systems for real-world civic, healthcar
 - 🎓 B.Tech in **Computer Science & Engineering** at **GITA Autonomous College, Bhubaneswar** (2025–2028, CGPA: **9.42**)
 - 🏆 Ranked **1st in CSE in all three years of Diploma** (2022–2025, CGPA: **9.24**) at Government Women's Polytechnic, Muzaffarpur & selected as **Junior Engineer at CEAT**
 - 🤖 Hands-on experience across **AI in Space & Drone Technology** (Indian Space Lab), **Data Science with Python** (BeeSkilled / AICTE), **AI & ML** (EduSkills / AICTE / Google), and **Python Programming** (ITSPRING EDUTECH)
-- 🔬 Interested in **Applied ML, Computer Vision, NLP, Leakage-Free Benchmarking, and Real-World Problem Solving**
+- 🔬 Interested in **AI and ML , Full Stack Web Development and Real-World Problem Solving.**
 - 🌐 Languages: **Hindi (Advanced)** · **English (Advanced)**
-- 📫 Reach me: **shambhavi90065@gmail.com** · **+91 9123154110** · **Bihar, India**
+- 📫 Reach me: **shambhavi90065@gmail.com**  · **Bihar, India**
 
 ---
 
@@ -70,11 +70,9 @@ WhatsApp-integrated platform letting rural citizens file road, water, and electr
 Computer vision web app built with YOLOv8 on a Roboflow cattle-diseases dataset to detect Lumpy Skin Disease from photos and help farmers identify illness early, deployed on Streamlit Cloud.  
 **Tech:** Python, YOLOv8, OpenCV, Streamlit
 
-### 📊 Research Paper — Leakage-Free Benchmark of Tabular Classifiers (ILPD)
-Benchmarked 10 ML classifiers on the Indian Liver Patient Dataset using repeated 5-fold cross-validation, demonstrating oversampling leakage effects alongside SHAP explainability, feature engineering, stacking, and threshold tuning.  
-**Tech:** Python, Scikit-learn, SHAP, Kaggle
 
----
+
+
 
 ## 📊 GitHub Statistics
 
